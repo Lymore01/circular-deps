@@ -1,0 +1,11 @@
+[
+  { "core": ["utils", "auth"] },
+  { "auth": ["api"] },
+  { "api": ["core"] },
+
+  { "dashboard": ["charts", "auth"] },
+  { "charts": ["data_service"] },
+  { "data_service": [] },
+
+  { "standalone": [] }
+]
